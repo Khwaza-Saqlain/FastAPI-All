@@ -1,0 +1,51 @@
+# =========================
+# Python Bytecode / Cache
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+
+
+# =========================
+# VS Code Settings
+# =========================
+.vscode/
+
+# =========================
+# OS Generated Files
+# =========================
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# =========================
+# Logs & Runtime Files
+# =========================
+*.log
+
+# =========================
+# Python Build Artifacts
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Test / Coverage
+# =========================
+.coverage
+htmlcov/
+
+# =========================
+# Secrets & Config
+# =========================
+.env
+*.pem
+*.key
